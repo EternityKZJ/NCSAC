@@ -1,0 +1,18 @@
+{
+  "train_idx": [
+    0,
+    2,
+    4,
+    5,
+    6
+  ],
+  "valid_idx": [
+    1
+  ],
+  "test_idx": [
+    3
+  ],
+  "train_size": 5,
+  "valid_size": 1,
+  "test_size": 1
+}
