@@ -101,7 +101,10 @@ class Agent:
             mapping = self.normalize_mapping(mapping)
 
         for local_key, node_id in mapping.items():
-            local_idx = safe_int(local_key)
+            if isinstance(local_key, int):
+                local_idx = local_key
+            else:
+                local_idx = safe_int(local_key)
             if local_idx is None:
                 continue
             yield local_idx, node_id
